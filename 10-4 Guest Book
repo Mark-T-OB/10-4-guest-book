@@ -1,0 +1,17 @@
+filename = 'guest_book.txt'
+
+while True:
+    name = input("Hi there friend. Please enter your name: ")
+    
+    if name == 'quit':
+        break
+    
+    print("Oh, hi there " + name + "! It's a pleasure to meet you. I'm a computer.")
+    
+    file = open(filename, 'a')
+    file.write(name + "\n")
+    file.close()
+print("guest book:")
+file = open(filename, 'r')
+print(file.read())
+file.close()
